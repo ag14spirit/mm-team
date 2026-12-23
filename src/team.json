@@ -1,0 +1,38 @@
+{
+  "company": {
+    "name": "MediaMerge",
+    "tagline": "Creative and effective sound, video and lighting solutions for churches, museums and businesses",
+    "phone": "+12056780588",
+    "address": {
+      "street": "12585 Old Highway 280",
+      "suite": "Suite 105",
+      "city": "Chelsea",
+      "state": "AL",
+      "zip": "35043",
+      "country": "USA"
+    },
+    "site": "https://team.mediamerge.com",
+    "website": "https://www.mediamerge.com/",
+    "facebook": "https://facebook.com/mediamerge",
+    "linkedin": "https://linkedin.com/company/mediamerge",
+    "instagram": "https://instagram.com/mediamerge"
+  },
+  "people": [
+    {"slug": "ken", "first": "Ken", "last": "McKibben", "title": "President", "email": "ken@mediamerge.com"},
+    {"slug": "tim", "first": "Tim", "last": "Ogletree", "title": "VP Engineering", "certification": "CTS-D", "text": "+12054220591", "email": "tim@mediamerge.com", "textOnCard": false},
+    {"slug": "leigh", "first": "Leigh", "last": "McKibben", "title": "Controller", "email": "leigh@mediamerge.com"},
+    {"slug": "rletts", "first": "Robb", "last": "Letts", "title": "Creative and Projects Manager", "extension": "113", "email": "rletts@mediamerge.com"},
+    {"slug": "staunton", "first": "Stephen", "last": "Taunton", "title": "Sales Manager", "extension": "101", "text": "+13345807447", "email": "staunton@mediamerge.com"},
+    {"slug": "jmckenna", "first": "Josh", "last": "McKenna", "title": "Project Manager", "extension": "105", "text": "+17137058482", "email": "jmckenna@mediamerge.com", "calendar": "https://calendar.notion.so/meet/joshmckenna/1h-meet-pm"},
+    {"slug": "nikki", "first": "Nikki", "last": "Wahl", "title": "Office Manager", "email": "purchasing@mediamerge.com"},
+    {"slug": "ajohns", "first": "Alex", "last": "Johns", "title": "Systems Designer", "certification": "CTS", "email": "ajohns@mediamerge.com"},
+    {"slug": "jason", "first": "Jason", "last": "Vieira", "title": "Systems Designer", "certification": "CTS", "extension": "112", "email": "jason@mediamerge.com"},
+    {"slug": "patrick", "first": "Patrick", "last": "Tisdale", "title": "Systems Designer", "extension": "111", "email": "patrick@mediamerge.com"},
+    {"slug": "iphilips", "first": "Ian", "last": "Philips", "title": "Business Development Representative", "extension": "102", "text": "+12057890918", "email": "iphilips@mediamerge.com"},
+    {"slug": "jrobinson", "first": "Jeff", "last": "Robinson", "title": "Site Superintendent", "certification": "CTS-I", "email": "jrobinson@mediamerge.com"},
+    {"slug": "lparker", "first": "Luke", "last": "Parker", "title": "Lead Installer", "email": "lparker@mediamerge.com"},
+    {"slug": "dsomerall", "first": "David", "last": "Somerall", "title": "Lead Installer", "certification": "CTS", "email": "dsomerall@mediamerge.com"},
+    {"slug": "cwest", "first": "Caleb", "last": "West", "title": "Installer", "email": "cwest@mediamerge.com"},
+    {"slug": "snolan", "first": "Sam", "last": "Nolan", "title": "Installer", "email": "snolan@mediamerge.com"}
+  ]
+}

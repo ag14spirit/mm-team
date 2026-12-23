@@ -3,17 +3,14 @@ VERSION:3.0
 N:Vieira;Jason;;;
 FN:Jason Vieira
 ORG:MediaMerge
-ADR;TYPE=WORK:12585 Old Highway 280, Suite 105, Chelsea, AL 35043
 TITLE:Systems Designer
-TEL;TYPE=CELL:
-TEL;TYPE=WORK:+12056780588,112
-TEL;TYPE=HOME:
-TEL;TYPE=MSG:
-EMAIL;TYPE=WORK:jason@mediamerge.com
-URL;TYPE=Digital Business Card:https://team.mediamerge.com/jason
+ADR;TYPE=WORK:;Suite 105;12585 Old Highway 280;Chelsea;AL;35043;USA
+TEL;TYPE=WORK,VOICE:+12056780588,112
+EMAIL;TYPE=INTERNET,WORK:jason@mediamerge.com
 URL:https://www.mediamerge.com/
-URL;TYPE=Website:https://www.mediamerge.com/
-URL;TYPE=LinkedIn:https://www.linkedin.com/company/mediamerge/
-KEY;TYPE=PGP;ENCODING=b:
-NOTE:Creative and effective sound, video and lighting solutions for churches, museums and businesses
+item1.URL:https://team.mediamerge.com/jason/
+item1.X-ABLabel:Digital Business Card
+item2.URL:https://linkedin.com/company/mediamerge
+item2.X-ABLabel:LinkedIn
+NOTE:Creative and effective sound\, video and lighting solutions for churches\, museums and businesses
 END:VCARD
