@@ -1,376 +1,42 @@
 <!DOCTYPE html>
-<html lang="en" style="background-color: #333c4e;">
-
+<!-- Generated from src/team.json by src/build.mjs. Edit those, not this file. -->
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" />
-  <script>
-    "http" == window.location.href.substr(0, 4) &&
-      "/" != window.location.href.slice(-1) &&
-      window.location.replace(window.location.href + "/");
-  </script>
-  <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#333c4e">
   <title>Our Team - Staff Directory</title>
-  <style>
-
-    /* The main container from your stylesheet is a flex container, which centers its children. 
-       This is the correct structure for replicating the original page's layout. */
-
-    body {
-        max-width: 60rem !important;
-    }
-    main {
-      margin-top: 0; /* Adjust margin for directory page */
-    }
-    .directory-title {
-      color: #f46a00;
-      font-weight: 800;
-      font-size: 2.25rem;
-      line-height: 1;
-      margin: 0;
-      text-align: center;
-    }
-    .directory-grid {
-      display: grid;
-      /* Creates a responsive grid that shows 2 columns on small screens and up to 4 on larger ones */
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 2rem 2rem; /* Row and column gap */
-      padding: 1rem;
-      width: 100%;
-      box-sizing: border-box;
-      justify-content: center;
-    }
-    .staff-member {
-      text-align: center;
-      transition: transform 0.5s ease;
-      /* padding: 1rem; */
-    }
-    .staff-member:hover {
-      transform: scale(1.025);
-    }
-    .staff-member a {
-      text-decoration: none;
-      color: #f46a00; /* Use text color from your theme */
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-    .staff-member img {
-      width: 6rem;
-      height: 6rem;
-      border-radius: 100%;
-      object-fit: cover;
-      margin-bottom: 0.5rem;
-    }
-    .staff-member .name {
-      font-size: 1rem;
-      font-weight: 600;
-      line-height: 1;
-    }
-    
-    /* Responsive adjustments for larger screens */
-    @media (min-width: 540px) { /* sm breakpoint */
-        .directory-grid {
-            grid-template-columns: repeat(2, minmax(200px, 300px));
-            justify-content: center;
-        }
-    }
-
-    @media (min-width: 960px) { /* lg breakpoint */
-        .directory-grid {
-            grid-template-columns: repeat(3, minmax(200px, 300px ));
-            justify-content: center;
-        }
-    }
-
-    @media (min-width: 1200px) { 
-        .directory-grid {
-            grid-template-columns: repeat(4, minmax(200px, 300px));
-            justify-content: center;
-        }
-    }
-  </style>
-  <style>
-    #body {
-      font-family: "Montserrat", sans-serif;
-      font-optical-sizing: auto;
-      font-weight: 500;
-      font-style: normal;
-    }
-  </style>
-  <link rel="stylesheet" href="./assets/style.min.css" />
+  <link rel="preload" href="./assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
 </head>
-
-<body id="body">
-  <main style="background-color: #eee; margin-top: 0px;">
-    <div class="headerImgC">
-      <img id="cover" src="https://assets.mediamerge.com/images/transforms/_heroFull/310/CU5-Optimized.webp" alt="Background Pattern" />
-      <img id="logo" src="./assets/logo.png" alt="Logo" />
+<body class="directory">
+  <main>
+    <div class="cover">
+      <img class="cover-photo" src="./assets/img/cover-900.webp" srcset="./assets/img/cover-900.webp 900w, ./assets/img/cover-1600.webp 1600w" sizes="(min-width: 60rem) 58rem, 100vw" width="900" height="506" alt="" fetchpriority="high">
+      <img class="cover-logo" src="./assets/logo.png" width="218" height="192" alt="MediaMerge">
     </div>
-
     <h1>Our Team</h1>
-    <p class="sub textColor">
-      Creative and effective sound, video and lighting solutions for churches, museums and businesses
-    </p>
-    
-    <!-- Grid container for all staff members -->
-    <div class="directory-grid">
-
-      <!-- Staff Member 1 -->
-      <div class="staff-member">
-        <a href="/ken"> <!-- Link to the individual's page -->
-          <img class="miniPhoto" src="./assets/img/ken.webp" alt="Headshot of Ken" width="96" height="96">
-          <p class="name">Ken</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 2 -->
-      <div class="staff-member">
-        <a href="/tim">
-          <img class="miniPhoto" src="./assets/img/tim.webp" alt="Headshot of Tim" width="96" height="96">
-          <p class="name">Tim</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 3 -->
-      <div class="staff-member">
-        <a href="/leigh">
-          <img class="miniPhoto" src="./assets/img/leigh.webp" alt="Headshot of Leigh" width="96" height="96">
-          <p class="name">Leigh</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 4 -->
-      <div class="staff-member">
-        <a href="/rletts">
-          <img class="miniPhoto" src="./assets/img/rletts.webp" alt="Headshot of Robb" width="96" height="96">
-          <p class="name">Robb</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 5 -->
-      <div class="staff-member">
-        <a href="/staunton">
-          <img class="miniPhoto" src="./assets/img/staunton.webp" alt="Headshot of Stephen" width="96" height="96" loading="lazy">
-          <p class="name">Stephen</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 6 -->
-      <div class="staff-member">
-        <a href="/jmckenna">
-          <img class="miniPhoto" src="./assets/img/jmckenna.webp" alt="Headshot of Josh" width="96" height="96" loading="lazy">
-          <p class="name">Josh</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 7 -->
-      <div class="staff-member">
-        <a href="/nikki">
-          <img class="miniPhoto" src="./assets/img/nikki.webp" alt="Headshot of Nikki" width="96" height="96" loading="lazy">
-          <p class="name">Nikki</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 8 -->
-      <div class="staff-member">
-        <a href="/ajohns">
-          <img class="miniPhoto" src="./assets/img/ajohns.webp" alt="Headshot of Alex" width="96" height="96" loading="lazy">
-          <p class="name">Alex</p>
-        </a>
-      </div>
-
-       <!-- Staff Member 9 -->
-       <div class="staff-member">
-        <a href="/jason">
-          <img class="miniPhoto" src="./assets/img/jason.webp" alt="Headshot of Jason" width="96" height="96" loading="lazy">
-          <p class="name">Jason</p>
-        </a>
-      </div>
-
-       <!-- Staff Member 10 -->
-       <div class="staff-member">
-        <a href="/patrick">
-          <img class="miniPhoto" src="./assets/img/patrick.webp" alt="Headshot of Patrick" width="96" height="96" loading="lazy">
-          <p class="name">Patrick</p>
-        </a>
-      </div>
-
-       <!-- Staff Member 11 -->
-       <div class="staff-member">
-        <a href="/iphilips">
-          <img class="miniPhoto" src="./assets/img/iphilips.webp" alt="Headshot of Ian" width="96" height="96" loading="lazy">
-          <p class="name">Ian</p>
-        </a>
-      </div>
-
-       <!-- Staff Member 12 -->
-       <div class="staff-member">
-        <a href="/jrobinson">
-          <img class="miniPhoto" src="./assets/img/jrobinson.webp" alt="Headshot of Jeff" width="96" height="96" loading="lazy">
-          <p class="name">Jeff</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 13 -->
-      <div class="staff-member">
-        <a href="/lparker">
-          <img class="miniPhoto" src="./assets/img/lparker.webp" alt="Headshot of Luke" width="96" height="96" loading="lazy">
-          <p class="name">Luke</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 14 -->
-      <div class="staff-member">
-        <a href="/dsomerall">
-          <img class="miniPhoto" src="./assets/img/dsomerall.webp" alt="Headshot of David" width="96" height="96" loading="lazy">
-          <p class="name">David</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 15 -->
-      <div class="staff-member">
-        <a href="/cwest">
-          <img class="miniPhoto" src="./assets/img/cwest.webp" alt="Headshot of Caleb" width="96" height="96" loading="lazy">
-          <p class="name">Caleb</p>
-        </a>
-      </div>
-
-      <!-- Staff Member 16 -->
-      <div class="staff-member">
-        <a href="/snolan">
-          <img class="miniPhoto" src="./assets/img/snolan.webp" alt="Headshot of Sam" width="96" height="96" loading="lazy">
-          <p class="name">Sam</p>
-        </a>
-      </div>
-
-    </div>
+    <p class="tagline">Creative and effective sound, video and lighting solutions for churches, museums and businesses</p>
+    <ul class="people">
+      <li><a href="/ken/"><img src="./assets/img/ken.webp" width="96" height="96" alt="">Ken</a></li>
+      <li><a href="/tim/"><img src="./assets/img/tim.webp" width="96" height="96" alt="">Tim</a></li>
+      <li><a href="/leigh/"><img src="./assets/img/leigh.webp" width="96" height="96" alt="">Leigh</a></li>
+      <li><a href="/rletts/"><img src="./assets/img/rletts.webp" width="96" height="96" alt="">Robb</a></li>
+      <li><a href="/staunton/"><img src="./assets/img/staunton.webp" width="96" height="96" alt="" loading="lazy">Stephen</a></li>
+      <li><a href="/jmckenna/"><img src="./assets/img/jmckenna.webp" width="96" height="96" alt="" loading="lazy">Josh</a></li>
+      <li><a href="/nikki/"><img src="./assets/img/nikki.webp" width="96" height="96" alt="" loading="lazy">Nikki</a></li>
+      <li><a href="/ajohns/"><img src="./assets/img/ajohns.webp" width="96" height="96" alt="" loading="lazy">Alex</a></li>
+      <li><a href="/jason/"><img src="./assets/img/jason.webp" width="96" height="96" alt="" loading="lazy">Jason</a></li>
+      <li><a href="/patrick/"><img src="./assets/img/patrick.webp" width="96" height="96" alt="" loading="lazy">Patrick</a></li>
+      <li><a href="/iphilips/"><img src="./assets/img/iphilips.webp" width="96" height="96" alt="" loading="lazy">Ian</a></li>
+      <li><a href="/jrobinson/"><img src="./assets/img/jrobinson.webp" width="96" height="96" alt="" loading="lazy">Jeff</a></li>
+      <li><a href="/lparker/"><img src="./assets/img/lparker.webp" width="96" height="96" alt="" loading="lazy">Luke</a></li>
+      <li><a href="/dsomerall/"><img src="./assets/img/dsomerall.webp" width="96" height="96" alt="" loading="lazy">David</a></li>
+      <li><a href="/cwest/"><img src="./assets/img/cwest.webp" width="96" height="96" alt="" loading="lazy">Caleb</a></li>
+      <li><a href="/snolan/"><img src="./assets/img/snolan.webp" width="96" height="96" alt="" loading="lazy">Sam</a></li>
+    </ul>
   </main>
-
-  <footer class="textColor" style="background-color: #eee">
-    Created with
-    <a href="https://enbizcard.vishnuraghav.com/" target="_blank" rel="noopener noreferrer"
-      class="textColor">EnBizCard</a>
-  </footer>
-  <script src="./assets/qrcode.min.js"></script>
-  <script>
-    let m = document.getElementById("modal"),
-      c = document.getElementById("close"),
-      ki = document.getElementById("keyView"),
-      cv = document.getElementById("copyView"),
-      curl = document.getElementById("copyURL"),
-      qrv = document.getElementById("qrView"),
-      qr = document.getElementById("qr"),
-      s = document.getElementById("share"),
-      sqr = document.getElementById("showQR"),
-      sk = document.getElementById("showKey");
-    function tC(e) {
-      "2rem" == e.style.top
-        ? ((e.style.visibility = "visible"),
-          (e.style.top = "0px"),
-          (e.style.opacity = 1))
-        : ((e.style.top = "2rem"),
-          (e.style.opacity = 0),
-          setTimeout(() => {
-            e.style.visibility = "hidden";
-          }, 200));
-    }
-    function dN(e) {
-      e.style.display = "none";
-    }
-    window.addEventListener("load", () => {
-      (document.querySelector("#topActions").style.display = "flex"),
-        (qr.innerHTML = new QRCode({
-          content: window.location.href,
-          container: "svg-viewbox",
-          join: !0,
-          ecl: "L",
-          padding: 0,
-        }).svg());
-    }),
-      navigator.canShare
-        ? s.addEventListener("click", () => {
-          navigator.share({
-            title: document.title,
-            text: "You can view my Digital Business Card here:",
-            url: window.location.href,
-          });
-        })
-        : s.addEventListener("click", () => {
-          tC(m), (cv.style.display = "flex"), dN(qrv), ki && dN(ki);
-        }),
-      sqr.addEventListener("click", () => {
-        tC(m), (qrv.style.display = "block"), dN(cv), ki && dN(ki);
-      }),
-      sk &&
-      sk.addEventListener("click", () => {
-        tC(m), ki && (ki.style.display = "flex"), dN(cv), dN(qrv);
-      }),
-      c.addEventListener("click", () => tC(m)),
-      curl.addEventListener("click", async () => {
-        let e = curl.querySelectorAll(".iconColor")[1];
-        await navigator.clipboard
-          .writeText(window.location.href)
-          .then((t) => {
-            (e.innerText = "Copied"),
-              setTimeout(() => {
-                e.innerText = "Copy URL";
-              }, 1e3);
-          });
-      });
-  </script>
-  <script>
-    let pC = document.querySelectorAll(".pCtrl"),
-      pP = document.querySelectorAll(".playPause"),
-      srcs = document.querySelectorAll(".source");
-    srcs.forEach((e) => {
-      (e.style.pointerEvents = "none"), e.removeAttribute("controls");
-    }),
-      pC.forEach((e, l) => {
-        e.style.display = "flex";
-        let r = e.querySelector(".currentTime"),
-          s = e.querySelector(".seekBar"),
-          t = e.querySelector(".playPause"),
-          a = t.querySelector(".play"),
-          c = t.querySelector(".pause");
-        srcs[l].addEventListener("timeupdate", () => {
-          let e = srcs[l].currentTime,
-            t = (100 / srcs[l].duration) * e;
-          (s.value = t),
-            100 == t &&
-            ((s.value = 0),
-              (a.style.display = "block"),
-              (c.style.display = "none"));
-          let o = Math.floor(e / 60),
-            y = Math.floor(e % 60);
-          o.toString().length < 2 && (o = "0" + o),
-            y.toString().length < 2 && (y = "0" + y),
-            (r.value = o + ":" + y);
-        }),
-          s.addEventListener("change", () => {
-            srcs[l].currentTime =
-              srcs[l].duration * (parseInt(s.value) / 100);
-          }),
-          t.addEventListener("click", () => {
-            srcs[l].paused
-              ? (srcs.forEach((e, r) => {
-                l != r && (e.paused || e.pause());
-              }),
-                pP.forEach((e, l) => {
-                  let r = e.querySelector(".play"),
-                    s = e.querySelector(".pause");
-                  (r.style.display = "block"), (s.style.display = "none");
-                }),
-                srcs[l].play(),
-                (a.style.display = "none"),
-                (c.style.display = "block"))
-              : (srcs[l].pause(),
-                (c.style.display = "none"),
-                (a.style.display = "block"));
-          });
-      });
-  </script>
-
+  <footer>Created with <a href="https://enbizcard.vishnuraghav.com/" target="_blank" rel="noopener noreferrer">EnBizCard</a></footer>
 </body>
 </html>

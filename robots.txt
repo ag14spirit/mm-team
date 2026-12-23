@@ -1,5 +1,4 @@
 # https://www.robotstxt.org/
-
-# Disallow crawling of all content
+# Pages carry a noindex tag, which crawlers must be able to fetch to obey.
 User-agent: *
-Disallow: /
+Disallow:
