@@ -14,7 +14,7 @@ const { company, people } = JSON.parse(readFileSync(join(root, 'src/team.json'),
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const a = company.address;
-const addressLine = `${a.street}, ${a.suite}, ${a.city}, ${a.state} ${a.zip}`;
+const addressLine = [a.street, a.suite, a.city, `${a.state} ${a.zip}`].filter(Boolean).join(', ');
 const phone = (p) => company.phone + (p.extension ? `,${p.extension}` : '');
 const cardUrl = (p) => `${company.site}/${p.slug}/`;
 
@@ -181,7 +181,7 @@ function vcard(p) {
     `ORG:${t(company.name)}`,
     `TITLE:${t(p.title)}`,
     // PO box; extended address; street; city; state; postal code; country
-    `ADR;TYPE=WORK:;${[a.suite, a.street, a.city, a.state, a.zip, a.country].map(t).join(';')}`,
+    `ADR;TYPE=WORK:;${[a.suite ?? '', a.street, a.city, a.state, a.zip, a.country].map(t).join(';')}`,
     `TEL;TYPE=WORK,VOICE:${phone(p)}`,
     p.text && `TEL;TYPE=CELL,MSG:${p.text}`,
     `EMAIL;TYPE=INTERNET,WORK:${p.email}`,
