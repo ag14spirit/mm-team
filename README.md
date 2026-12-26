@@ -42,14 +42,30 @@ This repository and everything in it are public, so only add details people are 
 
 Delete their entry, their folder and their photo, then rebuild.
 
+## Lock screen images
+
+Each person has a phone wallpaper at `<slug>/<slug>-lockscreen.jpg` (for example [team.mediamerge.com/jmckenna/jmckenna-lockscreen.jpg](https://team.mediamerge.com/jmckenna/jmckenna-lockscreen.jpg)). Its QR code holds the contact itself, so scanning it works without a connection.
+
+To use one, save the image to your phone and set it as the lock screen wallpaper. Keep it unzoomed, use a small clock, and turn off blur and depth effects.
+
+The build above doesn't update these. After changing someone's details or photo, redraw theirs (this one needs a browser):
+
+```sh
+npm install --no-save playwright && npx playwright install chromium
+node src/lockscreens.mjs jmckenna
+```
+
+Leave off the name to redraw everyone's.
+
 ## Layout
 
 ```
 src/team.json      company and staff details
 src/build.mjs      page and vCard templates
+src/lockscreens.mjs  lock screen image template
 src/vendor/        QR code library, used only by the build
 assets/            styles, card script, font and images
-<slug>/            generated card and contact
+<slug>/            generated card, contact and lock screen image
 _headers           Cloudflare Pages caching
 ```
 
